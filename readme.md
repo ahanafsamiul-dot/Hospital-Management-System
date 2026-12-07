@@ -1,38 +1,20 @@
 # 🏥 Hospital Management System
 
-html
-<p align="center">
-  A console-based Hospital Management System built with C.
-  <br>
-  Manage patients, doctors, user authentication, and billing through an interactive terminal interface.
-</p>
+\<p align="center">   A console-based Hospital Management System built with C.   \<br>   Manage patients, doctors, user authentication, and billing through an interactive terminal interface. \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c" alt="C">
-  <img src="https://img.shields.io/badge/Compiler-GCC-orange?style=for-the-badge&logo=gnu" alt="GCC">
-  <img src="https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge&logo=windows" alt="Windows">
-  <img src="https://img.shields.io/badge/Interface-CLI-black?style=for-the-badge" alt="CLI">
-</p>
-
+\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c](https://img.shields.io/badge/Language-C-blue?style=for-the-badge\&logo=c)" alt="C">   \<img src="[https://img.shields.io/badge/Compiler-GCC-orange?style=for-the-badge&logo=gnu](https://img.shields.io/badge/Compiler-GCC-orange?style=for-the-badge\&logo=gnu)" alt="GCC">   \<img src="[https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge&logo=windows](https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge\&logo=windows)" alt="Windows">   \<img src="[https://img.shields.io/badge/Interface-CLI-black?style=for-the-badge](https://img.shields.io/badge/Interface-CLI-black?style=for-the-badge)" alt="CLI"> \</p>
 
 ---
 
-
-
----
-
-## ASCII Art
-
-```text
 ## 🎨 ASCII Art
 
 ```text
  _   _  _____ _____ ______ _____ _____ ___   _
-| | | ||  _  |/  ___| | ___ \_   _|_   _/ _ \ | |
+| | | ||  _  |/  ___| | ___ \_   _|_   _|/ _ \ | |
 | |_| || | | |\ `--.  | |_/ / | |   | | / /_\ \| |
 |  _  || | | | `--. \ |  __/  | |   | | |  _  || |
 | | | || \_/ //\__/ / | |    _| |_  | | | | | || |____
-\_| |_/\___/ \____/  \_|    \___/  \_/ \_| |_/\_____/
+\_| |_/ \___/ \____/  \_|    \___/  \_/ \_| |_/ \_____/
 
  ___  ___  ___   _   _   ___  _____ _____ ___  ___ _____ _   _ _____
 |  \/  | / _ \ | | | / _ \|  __ \|  ___||  \/  ||  ___|| \ | |_   _|
@@ -47,8 +29,9 @@ html
  `--. \  \ /   `--. \ | | |  __| | |\/| |
 /\__/ /  | |  /\__/ / | | | |___ | |  | |
 \____/   \_/  \____/  \_/ \____/ \_|  |_/
-
 ```
+
+---
 
 ## 📌 Project Description
 
@@ -110,7 +93,6 @@ It uses binary file handling to store records locally, allowing information to r
 | Search doctors  |   ✅   |   ✅   |
 | Manage billing  |   ✅   |   ❌   |
 
-
 ## 🛠️ Technologies Used
 
 - **C (C99 / GNU C)** — Core programming language.
@@ -124,19 +106,19 @@ It uses binary file handling to store records locally, allowing information to r
 ```text
 Hospital-Management-System/
 │
-├── main.c              # Main function and program entry point
-├── functions.c         # Function definitions
-├── hospital.h          # Header files, structures and prototypes
-├── README.md           # Project documentation
-├── .gitignore          # Files excluded from Git
+├── main.c
+├── functions.c
+├── hospital.h
+├── README.MD
+├── .gitignore
 │
-└── screenshots/        # Application screenshots
-    ├── 01-main-menu.png
-    ├── 02-user-login.png
-    ├── 03-admin-dashboard.png
-    ├── 04-patient-management.png
-    ├── 05-doctor-management.png
-    └── 06-billing-system.png
+└── screenshots/
+    ├── main-menu.png
+    ├── patient-management.png
+    ├── doctor-management.png
+    ├── admin-dashboard.png
+    ├── billing-system.png
+    └── staff-panel.png
 ```
 
 ## ⚙️ How to Run
@@ -144,7 +126,7 @@ Hospital-Management-System/
 ### Requirements
 
 - GCC compiler (MinGW recommended for Windows).
-- Visual Studio Code or any C-compatible editor.
+- Visual Studio Code or another C-compatible editor.
 - Git (optional, for cloning the repository).
 
 ### Windows (MinGW / GCC)
@@ -152,7 +134,7 @@ Hospital-Management-System/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/ahanafsamiul/Hospital-Management-System.git
+git clone https://github.com/ahanafsamiul-dot/Hospital-Management-System.git
 ```
 
 **2. Enter the project directory**
@@ -173,16 +155,7 @@ gcc main.c functions.c -o hospital.exe
 .\hospital.exe
 ```
 
-### Linux / macOS
-
-Compilation and execution:
-
-```bash
-gcc main.c functions.c -o hospital
-./hospital
-```
-
-**Note:** The Linux/macOS version requires appropriate alternatives for Windows-specific functions such as `getch()` and `SetConsoleTextAttribute()`. Password input may be visible if a simple `getchar()` alternative is used.
+**Note:** This project uses Windows-specific functions, including `getch()` and `SetConsoleTextAttribute()`. It is intended to run on Windows.
 
 ## 🔑 Default Login Credentials
 
@@ -202,7 +175,7 @@ The application uses binary files to store records locally.
 | `patients.dat` | Patient records |
 | `doctors.dat`  | Doctor records  |
 
-The files are created in the working directory when the application saves data.
+These files are created in the working directory when the application saves data.
 
 ## ⚠️ Known Limitations
 
@@ -231,8 +204,8 @@ The files are created in the working directory when the application saves data.
 
 ---
 
-<p align="center">
+\<p align="center">
 &#x20; ⭐ If you find this project interesting, consider giving it a star!
-&#x20; <br>
-&#x20; <b>Built with C and a passion for learning.</b>
-</p>
+&#x20; \<br>
+&#x20; \<strong>Built with C and a passion for learning.\</strong>
+\</p>
