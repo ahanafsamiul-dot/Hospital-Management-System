@@ -204,8 +204,8 @@ These files are created in the working directory when the application saves data
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; ⭐ If you find this project interesting, consider giving it a star!
-&#x20; \<br>
-&#x20; \<strong>Built with C and a passion for learning.\</strong>
-\</p>
+&#x20; <br>
+&#x20; <strong>Built with C and a passion for learning.</strong>
+</p>
