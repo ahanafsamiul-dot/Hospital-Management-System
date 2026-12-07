@@ -1,6 +1,6 @@
 # 🏥 Hospital Management System
 
-```html
+html
 <p align="center">
   A console-based Hospital Management System built with C.
   <br>
@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge&logo=windows" alt="Windows">
   <img src="https://img.shields.io/badge/Interface-CLI-black?style=for-the-badge" alt="CLI">
 </p>
-```
+
 
 ---
 
@@ -227,8 +227,8 @@ The files are created in the working directory when the application saves data.
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; ⭐ If you find this project interesting, consider giving it a star!
-&#x20; \<br>
-&#x20; \<b>Built with C and a passion for learning.\</b>
-\</p>
+&#x20; <br>
+&#x20; <b>Built with C and a passion for learning.</b>
+</p>
