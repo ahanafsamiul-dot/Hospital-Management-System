@@ -1,8 +1,17 @@
 # 🏥 Hospital Management System
 
-<p align="center">   A console-based Hospital Management System built with C.   <br>   Manage patients, doctors, user authentication, and billing through an interactive terminal interface. </p>
+<p align="center">
+  A console-based Hospital Management System built with C.
+  <br>
+  Manage patients, doctors, user authentication, and billing through an interactive terminal interface.
+</p>
 
-<p align="center">   <img src="[https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c](https://img.shields.io/badge/Language-C-blue?style=for-the-badge\&logo=c)" alt="C">   <img src="[https://img.shields.io/badge/Compiler-GCC-orange?style=for-the-badge&logo=gnu](https://img.shields.io/badge/Compiler-GCC-orange?style=for-the-badge\&logo=gnu)" alt="GCC">   <img src="[https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge&logo=windows](https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge\&logo=windows)" alt="Windows">   <img src="[https://img.shields.io/badge/Interface-CLI-black?style=for-the-badge](https://img.shields.io/badge/Interface-CLI-black?style=for-the-badge)" alt="CLI"> </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c" alt="C">
+  <img src="https://img.shields.io/badge/Compiler-GCC-orange?style=for-the-badge&logo=gnu" alt="GCC">
+  <img src="https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge&logo=windows" alt="Windows">
+  <img src="https://img.shields.io/badge/Interface-CLI-black?style=for-the-badge" alt="CLI">
+</p>
 
 ---
 
@@ -205,7 +214,7 @@ These files are created in the working directory when the application saves data
 ---
 
 <p align="center">
-&#x20; ⭐ If you find this project interesting, consider giving it a star!
-&#x20; <br>
-&#x20; <strong>Built with C and a passion for learning.</strong>
+  ⭐ If you find this project interesting, consider giving it a star!
+  <br>
+  <strong>Built with C and a passion for learning.</strong>
 </p>
