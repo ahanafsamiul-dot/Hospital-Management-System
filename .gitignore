@@ -1,0 +1,18 @@
+
+# Executable files
+*.exe
+*.out
+*.o
+hospital
+
+# Database files
+patients.dat
+doctors.dat
+
+# Backup files
+main_backup.c
+main_backup.exe
+
+# Temporary files
+*.tmp
+
